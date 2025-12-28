@@ -1,0 +1,51 @@
+{
+    "global": {
+        "dover_tech_score": NaN,
+        "blur_ssim": NaN,
+        "blur_mse": NaN,
+        "canny_f1_score": NaN,
+        "canny_precision": NaN,
+        "canny_recall": NaN,
+        "depth_si_rmse": 0.11727595814225929,
+        "seg_m_iou": NaN,
+        "seg_recall": NaN
+    },
+    "per_video": [
+        {
+            "pred_video_uuid": "sample1",
+            "pred_video_file": "data/sample/generated/videos/sample1.mp4",
+            "gt_video_file": "data/sample/videos/sample1.mp4",
+            "video_caption_file": "data/sample/captions/sample1.json",
+            "pred_resized_video_file": "data/sample/generated/videos/sample1.mp4",
+            "force_recompute_gt_seg": true,
+            "force_recompute_gt_depth": true,
+            "fps": 24,
+            "pred_fps": 24,
+            "video_shape": [
+                120,
+                1080,
+                1920
+            ],
+            "gt_segmentation_pkl_file": "data/sample/sam2_pkls/sample1.pkl",
+            "gt_depth_npy_file": "data/sample/depth_npzs/sample1.npz",
+            "gt_depth_mp4_file": "data/sample/my_depth_mp4s/sample1.mp4",
+            "pred_segmentation_pkl_file": "data/sample/generated/segmentation/sample1.pkl",
+            "pred_segmentation_mp4_file": "data/sample/generated/segmentation/sample1.mp4",
+            "pred_depth_mp4_file": "data/sample/generated/depth/sample1.mp4",
+            "pred_blur_mp4_file": "data/sample/generated/blur/sample1.mp4",
+            "pred_canny_mp4_file": "data/sample/generated/canny/sample1.mp4",
+            "max_frames": 120,
+            "caption": "The video depicts a driving scene through a vibrant urban cityscape with modern architecture. The view is captured from the perspective inside a vehicle, as it cruises along a multi-lane road. Tall, contemporary buildings line both sides of the street, their facades showcasing a mix of glass and concrete. The road is relatively clear with only a few cars visible, including a red car passing by, and a yellow taxi turning the corner. The camera remains steady, focusing on the road and the surrounding city environment. Trees line the sidewalks, adding greenery to the urban setting. The scene is lit by bright sunlight, creating a clear, crisp atmosphere, and the vehicles proceed through an intersection, showing traffic lights and yellow lane markings guiding the flow. Commercial signs on the buildings add to the urban vibe, while the sky remains bright with no clouds. Pedestrians can be spotted along the sidewalks, enhancing the sense of a bustling yet calm city environment.",
+            "dover_tech_score": null,
+            "dover_tech_score_gt": null,
+            "canny_f1_score": null,
+            "canny_precision": null,
+            "canny_recall": null,
+            "blur_ssim": null,
+            "blur_mse": null,
+            "depth_si_rmse": 0.11727595814225929,
+            "seg_m_iou": null,
+            "seg_recall": null
+        }
+    ]
+}
